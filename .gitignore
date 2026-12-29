@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.json
+*secret*
+
+# Logs / local junk
+*.log
+
+# Local task export (contains machine name / SID / local path)
+task-backup-*.xml
+*.bak*
